@@ -1,5 +1,11 @@
 ## Hi there 👋
 
+我是一个热爱于搞OOP的人，喜欢玩Arduino和Python等内容
+[952313的统计](https://github-readme-stats.vercel.app/api?username=952313&theme=gotham)
+[语言记录](https://github-readme-stats.vercel.app/api/top-langs/?username=952313&layout=compact&theme=gotham)
+
+
+I love playing OOP, Arduino and Python.
 <!--
 **952313/952313** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
