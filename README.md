@@ -1,9 +1,9 @@
 ## Hi there 👋
 
 我是一个热爱于搞OOP的人，喜欢玩Arduino和Python等内容
-[952313的统计](https://github-readme-stats.vercel.app/api?username=952313&theme=gotham)
-[语言记录](https://github-readme-stats.vercel.app/api/top-langs/?username=952313&layout=compact&theme=gotham)
-
+![952313的统计](https://github-readme-stats.vercel.app/api?username=952313&theme=gotham)
+![语言记录](https://github-readme-stats.vercel.app/api/top-langs/?username=952313&layout=compact&theme=gotham)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 I love playing OOP, Arduino and Python.
 <!--
